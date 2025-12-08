@@ -1325,6 +1325,10 @@
         "isSelected": true
       },
       {
+        "path": "config\\oculus.properties",
+        "isSelected": true
+      },
+      {
         "path": "config\\patchouli-client.toml",
         "isSelected": true
       },
@@ -1471,6 +1475,14 @@
       {
         "path": "config\\ZombiesReworked-data.toml",
         "isSelected": true
+      },
+      {
+        "path": "crash-reports",
+        "isSelected": false
+      },
+      {
+        "path": "crash-reports\\crash-2025-12-08_00.57.48-fml.txt",
+        "isSelected": false
       },
       {
         "path": "datapacks",
@@ -1637,11 +1649,23 @@
         "isSelected": false
       },
       {
-        "path": "logs\\2025-12-07-1.log.gz",
+        "path": "logs\\telemetry\\20251208-1.json.gz",
         "isSelected": false
       },
       {
         "path": "logs\\2025-12-07-2.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\2025-12-07-3.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\2025-12-07-4.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\2025-12-08-1.log.gz",
         "isSelected": false
       },
       {
@@ -1650,6 +1674,14 @@
       },
       {
         "path": "logs\\debug-2.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\debug-3.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\debug-4.log.gz",
         "isSelected": false
       },
       {
@@ -1726,10 +1758,6 @@
       },
       {
         "path": "mods\\bocchium-1.20.1-0.0.3.jar",
-        "isSelected": true
-      },
-      {
-        "path": "mods\\catalogue-forge-1.20.1-1.8.0.jar",
         "isSelected": true
       },
       {
@@ -1993,10 +2021,6 @@
         "isSelected": true
       },
       {
-        "path": "mods\\libraryferret-forge-1.20.1-4.0.0.jar",
-        "isSelected": true
-      },
-      {
         "path": "mods\\Loot Beams Refork-forge-1.20.1-3.2.10.jar",
         "isSelected": true
       },
@@ -2054,6 +2078,10 @@
       },
       {
         "path": "mods\\Nirvana Lib-forge-1.20.1-2.0.17.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\oculus-mc1.20.1-1.8.0.jar",
         "isSelected": true
       },
       {
@@ -2213,10 +2241,6 @@
         "isSelected": true
       },
       {
-        "path": "mods\\yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
-        "isSelected": true
-      },
-      {
         "path": "mods\\Zombie Survival Kit-1.20.1-forge-2.1.8.jar",
         "isSelected": true
       },
@@ -2249,6 +2273,10 @@
         "isSelected": true
       },
       {
+        "path": "resourcepacks\\Blues_Better_Monstersv0.11.zip",
+        "isSelected": true
+      },
+      {
         "path": "resourcepacks\\FA+All_Extensions-v1.7.zip",
         "isSelected": true
       },
@@ -2274,6 +2302,10 @@
       },
       {
         "path": "resourcepacks\\The Graveyard - Terralith Compatability.zip",
+        "isSelected": true
+      },
+      {
+        "path": "resourcepacks\\[Moonsu] Better GUI for Sophisticated Backpacks 2.0 1.20-1.zip",
         "isSelected": true
       },
       {
@@ -20257,6 +20289,26 @@
         "isSelected": false
       },
       {
+        "path": "tacz_backup",
+        "isSelected": false
+      },
+      {
+        "path": "tacz_backup\\lradd_default_gun",
+        "isSelected": false
+      },
+      {
+        "path": "tacz_backup\\lradd_default_gun\\backup-20251208-010459-33c9e426a3694a526a5fc90f4b1e766b.zip",
+        "isSelected": false
+      },
+      {
+        "path": "tacz_backup\\tacz_default_gun",
+        "isSelected": false
+      },
+      {
+        "path": "tacz_backup\\tacz_default_gun\\backup-20251208-010556-c718866a4bcafc1f56188b3489a6db96.zip",
+        "isSelected": false
+      },
+      {
         "path": "xaero",
         "isSelected": false
       },
@@ -20282,7 +20334,7 @@
       },
       {
         "path": "README.md",
-        "isSelected": true
+        "isSelected": false
       },
       {
         "path": "rhino.local.properties",
