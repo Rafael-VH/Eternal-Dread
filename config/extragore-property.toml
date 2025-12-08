@@ -1,0 +1,336 @@
+# ExtraGore Particle Group Configuration
+# ------------------------------------------------------
+# This file enables the creation of custom blood particle properties for various entities.
+# Begin by uniquely naming each property group to effectively manage different settings.
+
+# Particle Behavior Options:
+# - Bounce: The particle will bounce off surfaces like a solid object.
+# - Stick: The particle will stick to walls and other surfaces.
+# - Magic: Some particles will fall to the ground while the majority will fly up to the sky.
+# - None: The particle won't have any special effects.
+
+# Particle Weight Options:
+# - Heavy: The particle will sink to the bottom when it's underwater.
+# - Light: The particle will float up to the top of the water.
+
+# Particle State Options:
+# - Liquid: The particle will get larger during its lifetime.
+# - Solid: The particle will remain the same size all the time.
+
+# Color Settings:
+# Set an RGB color value to visually distinguish particles for various entities.
+
+# How to Use:
+# 1. Define a group with a name, including behavior, weight, state, color and entity values.
+# 2. Example:
+#    ["Color Group Name"]
+#    behavior = Choose from "Stuck", "Bounce" or "None"
+#    weight = Choose from "Heavy" or "Light"
+#    state = Choose from "Liquid" or "Solid"
+#    color = "R,G,B"
+#    entities = ["entityID1", "entityID2"]
+# 3. You can modify or delete any predefined groups, except for the red group. The red group is non editable and serves only to show you unused entities which are compatible with different color groups.
+# 4. Add your custom color groups under an already predefined group, except for the red one.
+# 5. Ensure each color group has a unique name and is properly structured.
+
+# Note: Incorrectly formatted lines or unrecognized entity IDs will be ignored.
+# ------------------------------------------------------
+
+["Violet Group"]
+behavior = "Magic"
+weight = "Light"
+state = "Liquid"
+color = "128,0,128"
+entities = ["minecraft:enderman", "minecraft:endermite", "minecraft:phantom", "minecraft:shulker", "minecraft:silverfish", "minecraft:warden", "minecraft:ender_dragon"]
+
+["White Group"]
+behavior = "Bounce"
+weight = "Heavy"
+state = "Solid"
+color = "255,255,255"
+entities = ["minecraft:skeleton", "minecraft:ghast", "minecraft:iron_golem", "minecraft:skeleton_horse", "minecraft:snow_golem", "minecraft:stray", "minecraft:vex", "minecraft:wither_skeleton", "minecraft:allay", "minecraft:wither"]
+
+["Green Group"]
+behavior = "Stuck"
+weight = "Light"
+state = "Liquid"
+color = "0,255,0"
+entities = ["minecraft:cave_spider", "minecraft:creeper", "minecraft:slime", "minecraft:spider", "minecraft:witch"]
+
+["Yellow Group"]
+behavior = "Bounce"
+weight = "Heavy"
+state = "Solid"
+color = "255,255,0"
+entities = ["minecraft:blaze", "minecraft:magma_cube", "minecraft:strider"]
+
+["Blue Group"]
+behavior = "None"
+weight = "Light"
+state = "Liquid"
+color = "0,0,255"
+entities = ["minecraft:squid", "minecraft:elder_guardian", "minecraft:guardian", "minecraft:glow_squid"]
+
+# Auto generated red color group - do not edit. Use this as reference for unused entity IDs.
+"255,0,0" = [
+    "alexsmobs:snow_leopard",
+    "alexsmobs:seal",
+    "alexsmobs:roadrunner",
+    "alexsmobs:laviathan",
+    "minecraft:trader_llama",
+    "alexsmobs:endergrade",
+    "minecraft:horse",
+    "undead_revamp2:thepregnant",
+    "undead_revamp2:weakspot",
+    "minecraft:llama",
+    "alexsmobs:maned_wolf",
+    "the_flesh_that_hates:plaquethreelegcreature",
+    "graveyard:skeleton_creeper",
+    "alexsmobs:skreecher",
+    "minecraft:tadpole",
+    "minecraft:dolphin",
+    "alexsmobs:gelada_monkey",
+    "alexsmobs:hammerhead_shark",
+    "alexsmobs:dropbear",
+    "alexsmobs:tiger",
+    "graveyard:nightmare",
+    "alexsmobs:grizzly_bear",
+    "alexsmobs:murmur_head",
+    "undead_revamp2:slaveman",
+    "undead_revamp2:invisiclogger",
+    "undead_revamp2:invisiimmortal",
+    "minecraft:bee",
+    "mutantsbuff:invul",
+    "graveyard:reaper",
+    "alexsmobs:devils_hole_pupfish",
+    "the_flesh_that_hates:bruteplaquecreatureone",
+    "sona:sound_decoy",
+    "minecraft:illusioner",
+    "tombstone:spectral_wolf",
+    "undead_revamp2:thebeartamer",
+    "zombiesmore:explosive_zombie",
+    "minecraft:mooshroom",
+    "alexsmobs:bison",
+    "minecraft:drowned",
+    "minecraft:axolotl",
+    "alexsmobs:gorilla",
+    "the_flesh_that_hates:flesh_justice",
+    "alexsmobs:tusklin",
+    "undead_revamp2:thedungeon",
+    "the_flesh_that_hates:flesh_cocoon",
+    "alexsmobs:cosmic_cod",
+    "alexsmobs:underminer",
+    "undead_revamp2:thespectre",
+    "minecraft:wandering_trader",
+    "zombiesmore:boomer_zombie",
+    "the_flesh_that_hates:flesh_hunter_two",
+    "the_flesh_that_hates:flesh_human_head",
+    "alexsmobs:kangaroo",
+    "resourceful_zombie:lapis_lazuli_zombie",
+    "the_flesh_that_hates:flesh_servant",
+    "zombiesmore:cursed_head",
+    "undead_revamp2:propball_1",
+    "alexsmobs:hummingbird",
+    "mutantmonsters:mutant_zombie",
+    "undead_revamp2:therod",
+    "dreamcaslib:seismic_wave",
+    "hordes:drowned_player",
+    "zombiesmore:tank_zombie",
+    "mutantsbuff:shockwave",
+    "undead_revamp2:theordure",
+    "undead_revamp2:theheavy",
+    "alexsmobs:crow",
+    "resourceful_zombie:gold_zombie",
+    "alexsmobs:guster",
+    "the_flesh_that_hates:plaqueincubatorstart",
+    "resourceful_zombie:diamond_zombie",
+    "graveyard:wraith",
+    "minecraft:pufferfish",
+    "modern_structures:human_2",
+    "minecraft:fox",
+    "undead_revamp2:clogger",
+    "alexsmobs:warped_toad",
+    "minecraft:chicken",
+    "alexsmobs:giant_squid",
+    "minecraft:zombie",
+    "graveyard:acolyte",
+    "alexsmobs:emu",
+    "alexsmobs:cockroach",
+    "undead_revamp2:coppertar",
+    "resourceful_zombie:emerald_zombie",
+    "alexsmobs:flutter",
+    "minecraft:hoglin",
+    "alexsmobs:capuchin_monkey",
+    "hordes:husk_player",
+    "minecraft:polar_bear",
+    "minecraft:zombified_piglin",
+    "minecraft:turtle",
+    "minecraft:sheep",
+    "graveyard:ghoul",
+    "alexsmobs:rattlesnake",
+    "the_flesh_that_hates:flesh_vindicator",
+    "alexsmobs:bone_serpent_part",
+    "alexsmobs:raccoon",
+    "the_flesh_that_hates:flesh_sheep",
+    "minecraft:ravager",
+    "alexsmobs:bone_serpent",
+    "alexsmobs:potoo",
+    "alexsmobs:fly",
+    "alexsmobs:straddler",
+    "alexsmobs:sea_bear",
+    "alexsmobs:mudskipper",
+    "undead_revamp2:thewolf",
+    "undead_revamp2:therabidus",
+    "alexsmobs:sugar_glider",
+    "undead_revamp2:theposessive",
+    "undead_revamp2:thebidyupside",
+    "alexsmobs:crimson_mosquito",
+    "undead_revamp2:thebidy",
+    "alexsmobs:orca",
+    "undead_revamp2:the_moonflower",
+    "alexsmobs:jerboa",
+    "minecraft:bat",
+    "alexsmobs:cosmaw",
+    "the_flesh_that_hates:flesh_boomer",
+    "alexsmobs:comb_jelly",
+    "undead_revamp2:thehorrors",
+    "alexsmobs:skunk",
+    "alexsmobs:enderiophage",
+    "alexsmobs:sunbird",
+    "undead_revamp2:bigsucker",
+    "alexsmobs:tasmanian_devil",
+    "minecraft:cat",
+    "alexsmobs:stradpole",
+    "minecraft:tropical_fish",
+    "the_flesh_that_hates:plaquecontaminator",
+    "minecraft:panda",
+    "minecraft:zombie_villager",
+    "alexsmobs:froststalker",
+    "minecraft:giant",
+    "the_flesh_that_hates:flesh_suffer",
+    "alexsmobs:lobster",
+    "alexsmobs:seagull",
+    "alexsmobs:moose",
+    "undead_revamp2:theskeeper",
+    "alexsmobs:shoebill",
+    "alexsmobs:farseer",
+    "undead_revamp2:lechery",
+    "alexsmobs:warped_mosco",
+    "hordes:zombie_player",
+    "mutantsbuff:polarider",
+    "minecraft:husk",
+    "the_flesh_that_hates:flesh_pig",
+    "undead_revamp2:axestrom",
+    "the_flesh_that_hates:flesh_cow",
+    "alexsmobs:komodo_dragon",
+    "minecraft:donkey",
+    "mutantmonsters:mutant_skeleton",
+    "minecraft:piglin_brute",
+    "resourceful_zombie:redstone_zombie",
+    "mutantsbuff:shockwaves",
+    "alexsmobs:crocodile",
+    "alexsmobs:triops",
+    "alexsmobs:rhinoceros",
+    "alexsmobs:frilled_shark",
+    "the_flesh_that_hates:flesh_howler",
+    "resourceful_zombie:coal_zombie",
+    "alexsmobs:bald_eagle",
+    "undead_revamp2:neocrorines",
+    "the_flesh_that_hates:flesh_dog",
+    "alexsmobs:blobfish",
+    "graveyard:nameless_hanged",
+    "alexsmobs:mimicube",
+    "undead_revamp2:sucker",
+    "alexsmobs:void_worm",
+    "dreamcaslib:impact_wave",
+    "zombiesmore:boomer_charged",
+    "minecraft:parrot",
+    "alexsmobs:centipede_head",
+    "minecraft:frog",
+    "the_flesh_that_hates:flesh_piece",
+    "alexsmobs:banana_slug",
+    "mutantmonsters:mutant_creeper",
+    "alexsmobs:mimic_octopus",
+    "alexsmobs:bunfungus",
+    "alexsmobs:void_worm_part",
+    "minecraft:mule",
+    "minecraft:vindicator",
+    "alexsmobs:flying_fish",
+    "modern_structures:human",
+    "minecraft:evoker",
+    "the_flesh_that_hates:plaquecreatureone",
+    "alexsmobs:tarantula_hawk",
+    "undead_revamp2:thelurker",
+    "alexsmobs:cachalot_whale",
+    "graveyard:ghouling",
+    "graveyard:revenant",
+    "the_flesh_that_hates:plaquecreaturetwo",
+    "graveyard:lich",
+    "the_flesh_that_hates:plaquecreaturebaseone",
+    "tombstone:grave_guardian",
+    "undead_revamp2:thespitter",
+    "graveyard:corrupted_pillager",
+    "alexsmobs:terrapin",
+    "undead_revamp2:invisilehcery",
+    "zombiesmore:cursed_zombie",
+    "alexsmobs:anaconda",
+    "undead_revamp2:thesomnolence",
+    "minecraft:pig",
+    "alexsmobs:alligator_snapping_turtle",
+    "minecraft:goat",
+    "mutantmonsters:mutant_enderman",
+    "minecraft:cod",
+    "alexsmobs:mantis_shrimp",
+    "undead_revamp2:theswarmer",
+    "undead_revamp2:theimmortal",
+    "alexsmobs:platypus",
+    "mutantmonsters:spider_pig",
+    "minecraft:cow",
+    "alexsmobs:rocky_roller",
+    "alexsmobs:soul_vulture",
+    "alexsmobs:blue_jay",
+    "alexsmobs:toucan",
+    "the_flesh_that_hates:flesh_human",
+    "the_flesh_that_hates:flesh_pillager",
+    "minecraft:salmon",
+    "undead_revamp2:bomber",
+    "undead_revamp2:smokesmitter",
+    "the_flesh_that_hates:flesh_hunter_three",
+    "alexsmobs:anteater",
+    "alexsmobs:rain_frog",
+    "minecraft:rabbit",
+    "minecraft:pillager",
+    "alexsmobs:murmur",
+    "minecraft:zoglin",
+    "the_flesh_that_hates:flesh_community",
+    "resourceful_zombie:iron_zombie",
+    "undead_revamp2:invisiblebidy",
+    "alexsmobs:leafcutter_ant",
+    "undead_revamp2:thehorrorsdecoys",
+    "mutantsbuff:explosion",
+    "alexsmobs:mungus",
+    "alexsmobs:caiman",
+    "alexsmobs:spectre",
+    "mutantsbuff:stable_explosion",
+    "alexsmobs:catfish",
+    "mutantmonsters:endersoul_clone",
+    "minecraft:piglin",
+    "alexsmobs:skelewag",
+    "undead_revamp2:thesmoker",
+    "graveyard:corrupted_vindicator",
+    "alexsmobs:elephant",
+    "undead_revamp2:flame",
+    "undead_revamp2:thegliter",
+    "alexsmobs:gazelle",
+    "minecraft:sniffer",
+    "minecraft:zombie_horse",
+    "minecraft:camel",
+    "zombiesmore:crawler",
+    "the_flesh_that_hates:plaqueincubatorone",
+    "the_flesh_that_hates:flesh_villager",
+    "minecraft:ocelot",
+    "undead_revamp2:crackleball",
+    "minecraft:wolf",
+    "undead_revamp2:thehunter",
+    "undead_revamp2:deadclogger"
+]
